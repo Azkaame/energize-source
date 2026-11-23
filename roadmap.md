@@ -1,0 +1,4 @@
+- [x] Correct teacher review of pretest essays, activity scores, and saved grades.
+- [x] Verify deployed teacher policies/grants and grade validation; retry failed student progress saves.
+- [ ] Verify saved grades end-to-end with a teacher session and a submitted student record (current preview session is a student; no progress rows exist).
+- [x] Apply required package security update and verify preview.
