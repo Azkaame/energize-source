@@ -2,7 +2,7 @@
 
 E-modul pembelajaran IPA interaktif bertopik **energi** untuk siswa kelas VIII SMP. Siswa mengerjakan pretest, unit pembelajaran, dan posttest. Guru memantau progres serta menilai jawaban esai siswa.
 
-Proyek ini dibuat dan disinkronkan dengan [Lovable](https://lovable.dev).
+
 
 ## Fitur
 
